@@ -11,11 +11,17 @@
 
 </div>
 
+## Preview
+
+<p align="center">
+  <img src="docs/preview.png" width="96%" alt="Monkey head between a yellow and a cyan glowing panel in a dark room">
+</p>
+
 > Follows the [Brackeys lighting tutorial](https://www.youtube.com/watch?v=VnG2gOKV9dw) from 2018, redone in Unity 2022.3 with the Built-in Render Pipeline.
 
 ## Features
 
-- **Emissive light only:** a cyan panel and an orange panel light the whole room — the scene has no Light components.
+- **Emissive light only:** a cyan panel and a yellow panel light the whole room — the scene has no Light components.
 - **Baked bounce light:** the Progressive Lightmapper stores three bounces in one 1024×1024 directional lightmap.
 - **Baked ambient occlusion:** corners and contact areas darken without a screen-space effect.
 - **Post processing:** bloom, vignette, and ACES color grading, with temporal anti-aliasing on the camera.
@@ -72,13 +78,14 @@ git clone https://github.com/muhammadzaini213/Brackey-Learn.git
 ```
 Brackey-Learn/
 ├── .github/workflows/          # Windows and Linux build
-└── Assets/
-    ├── Material/               # Emissive materials and lighting settings
-    ├── Models/                 # Room and monkey
-    └── Scenes/
-        ├── SampleScene.unity   # The lit scene
-        ├── SampleScene/        # Baked lightmap and lighting data
-        └── SampleScene_Profiles/  # Post processing profile
+├── Assets/
+│   ├── Material/               # Emissive materials and lighting settings
+│   ├── Models/                 # Room and monkey
+│   └── Scenes/
+│       ├── SampleScene.unity   # The lit scene
+│       ├── SampleScene/        # Baked lightmap and lighting data
+│       └── SampleScene_Profiles/  # Post processing profile
+└── docs/                       # README image
 ```
 
 ## License
